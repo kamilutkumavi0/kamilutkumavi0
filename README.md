@@ -46,10 +46,6 @@
 
 ###
 
-<img src="https://raw.githubusercontent.com/kamilutkumavi0/kamilutkumavi0/output/snake.svg" alt="Snake animation" />
-
-###
-
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=kamilutkumavi0&theme=github" alt="Layout with last medium posts"  />
 </div>
